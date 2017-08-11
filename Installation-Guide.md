@@ -4,3 +4,5 @@
 `./clean.sh`  
 `./cmake.sh`  
 `make`  
+
+Note: c++ >= 11, cmake >= 3.5 requirement
